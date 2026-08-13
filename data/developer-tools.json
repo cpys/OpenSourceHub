@@ -46,5 +46,16 @@
             "agent",
             "coding"
         ]
+    },
+    {
+        "name": "Codex Quota Overlay",
+        "github": "https://github.com/cpys/codex-quota-overlay",
+        "description": "Open-source Windows and macOS companion that keeps Codex quota and reset timing visible while Codex is in use.",
+        "category": "Developer Tools",
+        "tags": [
+            "codex",
+            "desktop",
+            "productivity"
+        ]
     }
 ]
